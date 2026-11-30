@@ -1,6 +1,7 @@
 ---
 title: "Work"
 listing:
+  id: work-list
   contents: work
   type: default
   image-placeholder: ""
@@ -10,3 +11,11 @@ listing:
 
 Work samples on how people and education systems adapt to changes in work, and the methods
 I use for it.
+
+::: {#work-list}
+:::
+
+## [In progress]{.section-kicker} Current work
+
+**Education systems in Europe.** I am researching how education systems across Europe are
+set up today, as the groundwork for new policy documents on education at Volt Europa.
