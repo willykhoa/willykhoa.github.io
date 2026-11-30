@@ -6,7 +6,6 @@ listing:
   contents:
     - work/micro-credentials/index.qmd
     - work/policy-review/index.qmd
-    - work/measurement/index.qmd
   type: default
   fields: [title, subtitle, description]
   sort: false
