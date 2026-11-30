@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "work/policy-review/index.html",
+    "href": "work/policy-review/index.html",
+    "title": "How I review policy papers",
+    "section": "",
+    "text": "I review draft policy papers against a quality framework covering coherence, evidence base, feasibility, clarity, and social and political relevance. My approach runs along four lines of questioning rather than a fixed sequence. In practice the work is iterative, and findings at one stage send me back to an earlier one.\nProblem definition. Which causes and affected groups does the paper name, and which does it leave out? Omissions here determine the solution space available later.\nInternal coherence. I look for contradictions between objectives, scope and measures, for unclear boundaries, and for definition drift, where a central term changes meaning between sections.\nEvidence base. I check whether sources actually support the claims assigned to them, whether individual sources are carrying more weight than they can bear, and how well central claims hold against the wider research literature, including a deliberate search for counter-evidence.\nFeasibility and effect. Who implements the measure, under what incentives? How do affected actors respond, and could that response undercut the goal? What distributional effects follow?\nThroughout, I test whether several separate findings trace back to one deeper cause, and whether the severity of my critique is proportionate to the maturity of the document."
+  },
+  {
+    "objectID": "work/measurement/index.html",
+    "href": "work/measurement/index.html",
+    "title": "Method note: measuring performance when the setting distorts the number",
+    "section": "",
+    "text": "The problem. Trainers were assessed on class attendance. But a 6 p.m. class fills up on foot traffic alone, a 10 a.m. class does not, and a trend programme draws people regardless of who teaches it. The measure was confounded (distorted by outside factors) by time slot and programme popularity.\nThe approach. A weighted adjustment separated performance from the setting:\n\\[\\text{Adjusted score} = \\frac{\\text{Attendance}}{\\text{Capacity}} \\times \\frac{\\text{Time-slot multiplier}}{W_p}\\]\nwhere the time-slot multiplier weights how hard a slot is to fill and \\(W_p\\) neutralises the pull of popular programmes. Weights started from studio leads’ judgement and were revised against longitudinal attendance data.\nWhat it could not fix. The weights encode management’s view of what counts as performance, so the model removes one bias by introducing another. The check was partly circular, because the weights were revised on the same attendance data they were meant to correct. Single organisation, no control group: the structure of the problem generalises, the coefficients do not."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Five years in commercial research in Cologne, most recently as project manager: over a hundred secondary research projects across energy, automotive, banking and insurance, healthcare and education. The work meant tracking regulatory and macroeconomic developments, conducting expert interviews, and condensing findings into briefings and decision papers.\nSince 2026, volunteer work with Volt Europa as a policy quality reviewer and co-lead of its health policy community.\nM.Sc. Economics, University of Cologne (behavioural economics, market and mechanism design). Master’s thesis on optimal dynamic matching in markets without prices, such as kidney exchange (2021)."
+  },
+  {
+    "objectID": "about.html#methods-and-tools",
+    "href": "about.html#methods-and-tools",
+    "title": "About",
+    "section": "Methods and tools",
+    "text": "Methods and tools\nR (working knowledge: tidyverse, ggplot2); regression, structural equation modelling, factor and multilevel analysis (coursework); Orbis, Factiva, Eikon, Crunchbase; Elicit, NotebookLM."
+  },
+  {
+    "objectID": "about.html#languages",
+    "href": "about.html#languages",
+    "title": "About",
+    "section": "Languages",
+    "text": "Languages\nVietnamese (native), English (near-native), German (full professional proficiency)."
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "Work",
+    "section": "",
+    "text": "Work samples on how people and education systems adapt to changes in work, and the methods I use for it.\n\n\n\n\n\n\n\n\n\n\n\nHow often do people name AI when jobs change?\n\n\nHow people on German-language Reddit explain changes in work, and where AI fits in\n\n\nWeb version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”.\n\n\n\n\n\n\n\n\n\nMicro-credentials for lifelong learning and employability\n\n\nPolicy brief drafted for Volt Europa, June 2026\n\n\nWhy the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.\n\n\n\n\n\n\n\n\n\nHow I review policy papers\n\n\nPolicy quality review for Volt Europa, since May 2026\n\n\nThe four lines of questioning I use to test draft policy papers for coherence, evidence, feasibility and relevance.\n\n\n\n\n\n\n\n\n\nMethod note: measuring performance when the setting distorts the number\n\n\nFitness Lifestyle Group Vietnam, 2016–2018\n\n\nSeparating trainer performance from time slot and programme popularity, and what that adjustment could not fix.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "The best way to reach me is on LinkedIn."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Willy Khoa Nguyễn",
+    "section": "",
+    "text": "I study how people respond when work changes: their mindset, their resilience, and the choices they make about education, training and employability. Those choices depend partly on what people believe drives the labour market, so I look at the explanations people give and at the policies meant to help them adapt.\nI am looking for work as a policy advisor on education, skills and employment.\nMethods: narrative and text analysis in R, review of draft policy papers, and secondary research condensed into briefings for decision-makers."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Willy Khoa Nguyễn",
+    "section": "Selected work",
+    "text": "Selected work\n\n\n\n\n\n\n\nHow often do people name AI when jobs change?\n\n\nWeb version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”.\n\n\n\n\n\n\n\n\n\nMicro-credentials for lifelong learning and employability\n\n\nWhy the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.\n\n\n\n\n\n\n\n\n\nHow I review policy papers\n\n\nThe four lines of questioning I use to test draft policy papers for coherence, evidence, feasibility and relevance.\n\n\n\n\n\nNo matching items\n\nAll work →"
+  },
+  {
+    "objectID": "work/ai-narratives/index.html",
+    "href": "work/ai-narratives/index.html",
+    "title": "How often do people name AI when jobs change?",
+    "section": "",
+    "text": "Surveys find that many people in Germany expect artificial intelligence to cost jobs. In spring 2024, 53% agreed that robots and AI will make more jobs disappear than they create; across the European Union the figure was 66%. In 2025, 14% of employed people in Germany said an AI could completely replace them in their job.\nBut a survey question already prompts people to think about AI as part of their answer. It cannot show whether AI comes to mind when people explain, unprompted, why someone lost a job, why a firm stopped hiring or why a sector cannot find staff. This study measures how often people name AI when they explain such changes in their own words."
+  },
+  {
+    "objectID": "work/ai-narratives/index.html#why-the-explanations-people-use-matter",
+    "href": "work/ai-narratives/index.html#why-the-explanations-people-use-matter",
+    "title": "How often do people name AI when jobs change?",
+    "section": "Why the explanations people use matter",
+    "text": "Why the explanations people use matter\nMy core interest is how people respond to changes in the labour market, in particular their mindset, their resilience, and the choices they make about education, training and employability. Those choices depend partly on what people believe about themselves and about the world, for example about what drives the labour market. Research on inflation by Andre and colleagues shows that the explanation a household holds about inflation shapes what it expects to happen next. If the same is true for work, then a belief that AI is taking the jobs could change what people choose to study, which training adults take up and how people look for work, whether or not AI has touched their own job."
+  },
+  {
+    "objectID": "work/ai-narratives/index.html#what-i-measured",
+    "href": "work/ai-narratives/index.html#what-i-measured",
+    "title": "How often do people name AI when jobs change?",
+    "section": "What I measured",
+    "text": "What I measured\nI analysed posts from six German-language communities on Reddit where people discuss working life, vocational training, university studies, computer science, personal finance and general news, from January 2019 to September 2026. When a post explained a change in employment, I recorded the causes it named and the outcomes it attributed to them. I call such a causal account a narrative when it is a general claim or belief, as opposed to a first-hand report of what happened to the author. A narrative can contain several cause-and-effect links, such as AI leading to job losses.\nThe key design choice concerns the main sample. To measure how often AI is named, I drew it from posts that contain a word about employment (such as Stellenabbau, job cuts, or Arbeitsmarkt, labour market), with no AI word in the search. AI is therefore counted only when an author brings it up, alongside any other explanation."
+  },
+  {
+    "objectID": "work/ai-narratives/index.html#ai-is-one-explanation-among-several-not-the-leading-one",
+    "href": "work/ai-narratives/index.html#ai-is-one-explanation-among-several-not-the-leading-one",
+    "title": "How often do people name AI when jobs change?",
+    "section": "AI is one explanation among several, not the leading one",
+    "text": "AI is one explanation among several, not the leading one\nSince the release of ChatGPT, one in seven narratives about employment names AI as a cause (14.0%, 38 of 271 narratives; 95% confidence interval 10.1% to 18.7%). Before ChatGPT, it was 2.6%, based on just two narratives (2 of 77).\n\n\n\nWhich causes people name when they explain a change in employment\n\n\nShare of narratives naming each cause, employment posts since December 2022. A narrative can name more than one cause.\nFirms’ decisions (40%) and the state of the economy (24%) are named clearly more often. Labour supply and policy are named about as often as AI. AI has become a regular explanation for changes in employment, but most narratives name other causes.\nThis does not contradict the surveys. A closed question already makes the answer more salient in the mind of the respondents while unprompted writing avoids this reminder. Hence, an answer offered in a list is chosen more often than it is named spontaneously (Schwarz and Oyserman 2001)."
+  },
+  {
+    "objectID": "work/ai-narratives/index.html#ai-is-a-belief-about-the-future-rarely-an-experience",
+    "href": "work/ai-narratives/index.html#ai-is-a-belief-about-the-future-rarely-an-experience",
+    "title": "How often do people name AI when jobs change?",
+    "section": "AI is a belief about the future, rarely an experience",
+    "text": "AI is a belief about the future, rarely an experience\nThe clearest pattern concerns how people write about AI.\n\nFirst-hand reports do not name AI. Since ChatGPT’s release, none of the 231 posts in which people described a change in their own job, or that of someone they know, named AI as the cause. Of 183 posts in which authors reported losing their own job and gave a reason, three named AI (1.6%). A US survey by Gallup, not directly comparable, points the same way, with 1% of laid-off workers naming AI or automation as the reason they were let go.\nAI is described as something that will happen to sectors and occupations. Of the cause-and-effect links that name AI, 63% concern a sector or occupation, 25% the whole economy and only 12% a single firm. More than half (56%) are predictions about the future.\nWhen AI actually affects people’s own jobs, it is usually through a change in tasks. In the AI sample since ChatGPT’s release, 55 posts describe AI changing the author’s own job, and 50 of them describe a change in tasks.\n\nWhen people write about AI in general, it is usually about lost jobs. When they write about AI in their own job, it is usually about changed tasks. These two descriptions need not contradict each other. Most AI narratives are predictions, and a prediction about future job losses cannot yet be checked against what people experience now."
+  },
+  {
+    "objectID": "work/ai-narratives/index.html#the-ai-narrative-is-mostly-about-harm-and-often-disputed",
+    "href": "work/ai-narratives/index.html#the-ai-narrative-is-mostly-about-harm-and-often-disputed",
+    "title": "How often do people name AI when jobs change?",
+    "section": "The AI narrative is mostly about harm, and often disputed",
+    "text": "The AI narrative is mostly about harm, and often disputed\nAlmost three in four AI narratives (72.5%) name only negative outcomes for workers, such as jobs destroyed, fewer entry-level jobs or a hiring freeze. One in five (20.3%) says that AI changes what people do in their jobs without saying that jobs are lost. New jobs hardly appear. Only 3.9% of the cause-and-effect links that name AI end in jobs created.\n\n\n\nThe average narrative, with causes on the left and outcomes on the right\n\n\nThe average of all 627 narratives in posts with a keyword. Circle size shows the share of narratives naming a factor, and line width the share containing a link. AI is shown in red. This set includes posts selected for mentioning AI, so AI appears in 35% of them. How often AI is named is shown in the bar chart above, not here.\nThe most common single link in the graph is AI leading to jobs destroyed, contained in 23% of these narratives. The link from AI to a change in tasks is contained in 8%.\nClaims about AI also meet more disagreement than claims about other causes. Of the replies to a claim that names AI, 16% reject it, against fewer than 1% of the replies to claims about the economy or firms’ decisions. Even among posts that mention AI and link it to a change in employment, fewer than half (43%) assert the link themselves. The others pass on someone else’s claim, question it or reject it."
+  },
+  {
+    "objectID": "work/ai-narratives/index.html#what-this-suggests-for-policy",
+    "href": "work/ai-narratives/index.html#what-this-suggests-for-policy",
+    "title": "How often do people name AI when jobs change?",
+    "section": "What this suggests for policy",
+    "text": "What this suggests for policy\nThree implications follow, within the limits of a single study of online communities.\n\nAgreeing with a survey statement about AI is different from naming AI unprompted. High agreement with survey statements that AI will destroy jobs does not show that AI is the explanation people give in their own words. Policy that responds to public worry about AI should measure that worry in both ways, with closed and with open questions.\nCareers guidance could say more about changing tasks and new jobs. In these communities, AI narratives are mostly about jobs being lost, while changing tasks and new jobs rarely appear. A belief that AI will replace people might also lead to a general sense of helplessness, which in turn might reduce the willingness to retrain or to rethink important decisions about education. Whether such narratives actually change people’s choices is a hypothesis for an experiment, not something this study can show.\nKeyword searches and AI coders need checking. The keyword search found only about four in ten of the relevant posts. Measured over all posts, AI’s share among the narratives is 17.4% rather than 14.0%. The language model that coded the texts also saw causes where I saw none. Anyone who monitors public opinion on social media with these tools should measure how often the tools err.\n\n\nHow I did it\nData. Complete post archives of six German-language subreddits (789,879 posts, January 2019 to September 2026). 27,611 posts contain at least one keyword about employment or AI.\nSamples. Three random samples, each drawn once with a recorded seed before any post was read. They comprise 8,070 posts with an employment keyword (for how often AI is named), 3,600 posts with an AI keyword (for what AI narratives say), and 2,455 posts without any keyword (to measure what the keyword search misses). Weights carry the results from the posts read to all the posts each sample was drawn from.\nCoding with a language model. A large language model (Claude Opus 5.5) coded every post and comment against a written codebook adapted from Andre et al. I wrote the codebook with the model, decided every question about its rules and logged each revision.\nMy blind checks. I coded random samples myself without seeing the model’s codes. In the final check of 180 units, agreement on whether a post states a cause at all was low (Krippendorff’s α = .43). In 50 of the 51 disagreements, the model saw a cause and I did not. Because the model over-detects causes other than AI, correcting for this error raises AI’s share among narratives, from 14.0% to 15.4% (95% interval 9.8% to 26.2%). The paper reports both figures.\nLimits. Reddit users are a self-selected group, and the communities were chosen by hand. Many Reddit posts ask for advice or describe personal problems, which may explain why firms’ decisions are named so often as a cause of changes in employment. The results describe what is written in these communities, not what people in Germany believe.\n\nRead the full paper (PDF, 47 pages), with the methods, all tables, the reliability checks and a list of every change made to the analysis plans.\nSource cited beyond the paper. Schwarz, N., and Oyserman, D. (2001). Asking questions about behavior: Cognition, communication, and questionnaire construction. American Journal of Evaluation, 22(2), 127–160.\nNo Reddit post is quoted in this article."
+  },
+  {
+    "objectID": "work/micro-credentials/index.html",
+    "href": "work/micro-credentials/index.html",
+    "title": "Micro-credentials for lifelong learning and employability",
+    "section": "",
+    "text": "A problem-scoping paper on why the EU’s 2022 Council Recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling. The paper works from the implementation gap rather than from the absence of a framework: it breaks the problem into funding, uneven national implementation, and missing labour-market credibility, and maps each to a measurable goal.\nThe analytical work is in the scoping: where the problem boundary lies, what it depends on, and what is deliberately excluded. The limitations section sets out where the draft is weakest and under what conditions it would no longer hold.\nSources: 2022 Council Recommendation, European Commission implementation progress report, Cedefop, peer-reviewed labour-market research.\nWorking draft submitted for internal review, adapted for external reading. Not an adopted party position."
+  }
+]
