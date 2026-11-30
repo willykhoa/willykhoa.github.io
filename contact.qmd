@@ -2,5 +2,5 @@
 title: "Contact"
 ---
 
-The best way to reach me is on [LinkedIn](https://linkedin.com/in/willykhoanguyen/).
-
+You can reach me by email at [willykhoa.nguyen@gmail.com](mailto:willykhoa.nguyen@gmail.com)
+or on [LinkedIn](https://linkedin.com/in/willykhoanguyen/).
