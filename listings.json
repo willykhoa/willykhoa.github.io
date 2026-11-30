@@ -11,9 +11,9 @@
   {
     "listing": "/index.html",
     "items": [
-      "/work/ai-narratives/index.html",
       "/work/micro-credentials/index.html",
-      "/work/policy-review/index.html"
+      "/work/policy-review/index.html",
+      "/work/measurement/index.html"
     ]
   }
 ]

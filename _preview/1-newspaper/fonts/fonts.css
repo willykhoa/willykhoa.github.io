@@ -1,0 +1,10 @@
+/* Self-hosted open-source fonts (SIL Open Font License, see OFL-*.txt).
+   Served from this site only: nothing is loaded from Google or other servers. */
+@font-face { font-family: "Newsreader"; src: url("Newsreader.ttf") format("truetype");
+  font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url("Newsreader-Italic.ttf") format("truetype");
+  font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url("LibreFranklin.ttf") format("truetype");
+  font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url("LibreFranklin-Italic.ttf") format("truetype");
+  font-weight: 100 900; font-style: italic; font-display: swap; }

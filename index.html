@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Willy Khoa Nguyễn</title>
+<title>Willy Khoa Nguyen</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -31,13 +31,9 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -48,20 +44,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-26e64c1bf80444db846a92120d4fd4f3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -79,20 +63,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-featured .list');
+    const listingTargetEl = window.document.querySelector('#listing-more-work .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-categories','listing-title','listing-subtitle','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-featured'] = new List('listing-featured', options);
+    window['quarto-listings']['listing-more-work'] = new List('listing-more-work', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -130,10 +114,10 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="fonts/fonts.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -141,18 +125,14 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Willy Khoa Nguyễn</span>
+    <span class="navbar-title">Willy Khoa Nguyen</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Home</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./work.html"> 
 <span class="menu-text">Work</span></a>
@@ -165,96 +145,139 @@ window.Quarto = {
     <a class="nav-link" href="./contact.html"> 
 <span class="menu-text">Contact</span></a>
   </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://linkedin.com/in/willykhoanguyen/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Willy Khoa Nguyễn</h1>
-<p class="subtitle lead">Mindset, resilience and employability: how people respond when work changes</p>
+
+
+
+<div class="home">
+<div class="masthead">
+<p class="site-name" role="heading" aria-level="1">
+Willy Khoa Nguyen
+</p>
+<p class="tagline">
+Capable of more than we’re told.
+</p>
+<div class="statement">
+<p>Education is the strongest lever we have for a good life and a working democracy, if everyone has access to it, in school and long after. Good education gives people trust in their own abilities and the confidence that they can grow into whatever comes next. AI will not be the last upheaval in how we live and work. I study how people respond to such change, and what education can do so that people, and democracy with them, come out of it stronger.</p>
 </div>
-
-
-
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<p>I study how people respond when work changes: their mindset, their resilience, and the choices they make about education, training and employability. Those choices depend partly on what people believe drives the labour market, so I look at the explanations people give and at the policies meant to help them adapt.</p>
-<p>I am looking for work as a <strong>policy advisor</strong> on education, skills and employment.</p>
-<p><strong>Methods:</strong> narrative and text analysis in R, review of draft policy papers, and secondary research condensed into briefings for decision-makers.</p>
-<section id="selected-work" class="level2">
-<h2 class="anchored" data-anchor-id="selected-work">Selected work</h2>
-<div id="listing-featured" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-date-sort="1795647600000" data-listing-file-modified-sort="1796034139976" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1598">
-<a href="./work/ai-narratives/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-How often do people name AI when jobs change?
-</h5>
-<div class="card-text listing-description">
-<p>Web version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”.</p>
+<p>I’m open to research and policy roles in education and skills. <a href="./about.html">More about me</a> · <a href="https://linkedin.com/in/willykhoanguyen/">LinkedIn</a></p>
+</div>
+<div class="lead-story">
+<div class="lead-text">
+<p class="kicker">
+Latest research · November 2026
+</p>
+<h2 class="lead-headline anchored">
+<a href="./work/ai-narratives/index.html">How often do people name AI when jobs change?</a>
+</h2>
+<p>I studied how people on German-language Reddit explained changes in work between 2019 and 2026. Since ChatGPT’s release, one in seven of those explanations names AI as a cause. Firms’ decisions (40%) and the economy (24%) come up far more often, and none of 231 first-hand accounts of a changed job named AI.</p>
+<p><a href="./work/ai-narratives/index.html">Read the article</a> · <a href="work/ai-narratives/PAPER_v6_final.pdf">Full paper (PDF, 47 pages)</a></p>
+</div>
+<div class="lead-chart">
+<p><img src="work/ai-narratives/article_figures/causes_named.png" class="img-fluid" alt="Bar chart: share of narratives naming each cause of a change in employment since December 2022. Firms' decisions 40.2%, the economy 24.4%, AI 14.0%, labour supply 12.2%, policy 8.5%."></p>
 </div>
 </div>
-</div></a>
+<h2 class="section-label anchored">
+More work
+</h2>
+<div id="listing-more-work" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="UG9saWN5JTIwYnJpZWY=" data-listing-date-sort="1780264800000" data-listing-file-modified-sort="1796059319049" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="112">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./work/micro-credentials/index.html" class="no-external-icon">Micro-credentials for lifelong learning and employability</a>
+</h3>
+<div class="listing-subtitle">
+<a href="./work/micro-credentials/index.html" class="no-external-icon">Policy brief drafted for Volt Europa, June 2026</a>
 </div>
-<div class="g-col-1" data-index="1" data-listing-date-sort="1780264800000" data-listing-file-modified-sort="1796034139977" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="112">
-<a href="./work/micro-credentials/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Micro-credentials for lifelong learning and employability
-</h5>
-<div class="card-text listing-description">
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UG9saWN5JTIwYnJpZWY='); return false;">Policy brief</div>
+
+</div>
+<div class="listing-description">
+<a href="./work/micro-credentials/index.html" class="no-external-icon">
 <p>Why the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.</p>
+</a>
 </div>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-listing-date-sort="1777586400000" data-listing-file-modified-sort="1796034139978" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="180">
-<a href="./work/policy-review/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-How I review policy papers
-</h5>
-<div class="card-text listing-description">
-<p>The four lines of questioning I use to test draft policy papers for coherence, evidence, feasibility and relevance.</p>
+<div class="metadata">
+
 </div>
 </div>
-</div></a>
+<div class="quarto-post image-right" data-index="1" data-categories="TWV0aG9k" data-listing-date-sort="1777586400000" data-listing-file-modified-sort="1796061952717" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="795">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./work/policy-review/index.html" class="no-external-icon">Reviewing policy documents at Volt Europa</a>
+</h3>
+<div class="listing-subtitle">
+<a href="./work/policy-review/index.html" class="no-external-icon">Policy quality review, since May 2026</a>
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWV0aG9k'); return false;">Method</div>
+
+</div>
+<div class="listing-description">
+<a href="./work/policy-review/index.html" class="no-external-icon">
+<p>What I check when I review draft policies and changes to Volt’s core principles, with two examples.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="TWV0aG9kJTIwbm90ZQ==" data-listing-date-sort="1514761200000" data-listing-file-modified-sort="1796059319071" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="146">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./work/measurement/index.html" class="no-external-icon">Method note: measuring performance when the setting distorts the number</a>
+</h3>
+<div class="listing-subtitle">
+<a href="./work/measurement/index.html" class="no-external-icon">Fitness Lifestyle Group Vietnam, 2016–2018</a>
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWV0aG9kJTIwbm90ZQ=='); return false;">Method note</div>
+
+</div>
+<div class="listing-description">
+<a href="./work/measurement/index.html" class="no-external-icon">
+<p>Separating trainer performance from time slot and programme popularity, and what that adjustment could not fix.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+
+</div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-<p><a href="./work.html">All work →</a></p>
+<p><a href="./work.html">See all work</a></p>
+</div>
 
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -737,13 +760,20 @@ How I review policy papers
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© 2026 Willy Khoa Nguyen</p>
+</div>   
     <div class="nav-footer-center">
-<p>© 2026 Willy Khoa Nguyễn</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://linkedin.com/in/willykhoanguyen/">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>
