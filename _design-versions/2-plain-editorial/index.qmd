@@ -1,0 +1,61 @@
+---
+pagetitle: "Willy Khoa Nguyen"
+page-layout: full
+listing:
+  id: more-work
+  contents:
+    - work/micro-credentials/index.qmd
+    - work/policy-review/index.qmd
+    - work/measurement/index.qmd
+  type: default
+  fields: [title, subtitle, description]
+  sort: false
+  image-placeholder: ""
+---
+
+::::: {.home}
+
+:::: {.masthead}
+<p class="site-name" role="heading" aria-level="1">Willy Khoa Nguyen</p>
+
+<p class="tagline">Capable of more than we’re told.</p>
+
+::: {.statement}
+Education is the strongest lever we have for a good life and a working democracy, if
+everyone has access to it, in school and long after. Good education gives people trust in
+their own abilities and the confidence that they can grow into whatever comes next. AI will not
+be the last upheaval in how we live and work. I study how people respond to such change, and
+what education can do so that people, and democracy with them, come out of it stronger.
+:::
+
+I'm open to research and policy roles in education and skills.
+[More about me](about.qmd) · [LinkedIn](https://linkedin.com/in/willykhoanguyen/)
+::::
+
+:::: {.lead-story}
+::: {.lead-text}
+<p class="kicker">Latest research · November 2026</p>
+
+<h2 class="lead-headline"><a href="work/ai-narratives/index.qmd">How often do people name AI when jobs change?</a></h2>
+
+I studied how people on German-language Reddit explained changes in work between 2019 and
+2026. Since ChatGPT's release, one in seven of those explanations names AI as a cause.
+Firms' decisions (40%) and the economy (24%) come up far more often, and none of 231
+first-hand accounts of a changed job named AI.
+
+[Read the article](work/ai-narratives/index.qmd) · [Full paper (PDF, 47 pages)](work/ai-narratives/PAPER_v6_final.pdf)
+:::
+
+::: {.lead-chart}
+![](work/ai-narratives/article_figures/causes_named.png){fig-alt="Bar chart: share of narratives naming each cause of a change in employment since December 2022. Firms' decisions 40.2%, the economy 24.4%, AI 14.0%, labour supply 12.2%, policy 8.5%."}
+:::
+::::
+
+<h2 class="section-label">More work</h2>
+
+::: {#more-work}
+:::
+
+[See all work](work.qmd)
+
+:::::

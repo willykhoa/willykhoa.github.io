@@ -1,0 +1,109 @@
+/*-- scss:defaults --*/
+// Hybrid: editorial typography (Newsreader serif for headlines and reading)
+// on a brutalist structure (thick black rules, monospace labels, hard shadows,
+// faint exposed grid, one signal colour). Grounded, a little rough on purpose.
+
+$ink:    #111111;
+$paper:  #f3f1ea;
+$signal: #ff4d00;
+$grey:   #555555;
+$grid:   rgba(17, 17, 17, .05);
+$mono:   ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+$serif:  "Newsreader", Georgia, serif;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $ink;
+$primary: $ink;
+$font-family-base: $serif;
+$font-family-sans-serif: $serif;
+$headings-font-family: $serif;
+$headings-font-weight: 700;
+$font-size-base: 1.125rem;
+$line-height-base: 1.6;
+$border-radius: 0;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $signal;
+$footer-bg: $ink;
+
+/*-- scss:rules --*/
+
+body {
+  background-image: linear-gradient($grid 1px, transparent 1px),
+                    linear-gradient(90deg, $grid 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+a { text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: $signal; color: $ink; text-decoration: none; }
+h2 { border-bottom: none !important; }
+
+.navbar { border-bottom: 3px solid $ink; box-shadow: none; }
+.navbar-title { font-family: $serif; font-weight: 700; font-size: 1.3rem; }
+.navbar .nav-link { font-family: $mono; font-size: .8rem; text-transform: uppercase; }
+.nav-footer { color: $paper; font-family: $mono; font-size: .8rem; a { color: $paper; } }
+
+main.content { max-width: 740px; }
+.quarto-title .title { font-size: 2.6rem; line-height: 1.08; }
+.quarto-title .subtitle { font-style: italic; color: $grey; font-size: 1.25rem; }
+#title-block-header { border-bottom: 3px solid $ink; padding-bottom: 1rem; margin-bottom: 1.5rem; }
+#title-block-header .quarto-title-meta { display: none !important; }
+.quarto-figure figcaption { display: none; }
+figure img, p > img { border: 2px solid $ink; background: #fff; box-shadow: 6px 6px 0 $ink; }
+
+.quarto-listing-default .quarto-post {
+  display: block !important; background: #fff; border: 2px solid $ink !important;
+  box-shadow: 5px 5px 0 $ink; padding: 1.1rem 1.3rem; margin-bottom: 1.25rem;
+  .thumbnail, .metadata { display: none !important; }
+  .listing-title, h3 { font-family: $serif; font-size: 1.35rem; margin-bottom: .2rem; }
+  .listing-subtitle { font-family: $mono; font-size: .75rem; text-transform: uppercase; color: $grey; }
+  .listing-description { font-size: 1rem; margin-top: .35rem; }
+  &:hover { box-shadow: 5px 5px 0 $signal; }
+}
+
+// ---- Home ----
+main.content.column-page { max-width: none; }
+.home { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+
+.masthead {
+  padding: 2.75rem 0 2rem; border-bottom: 6px solid $ink;
+  .site-name { font-family: $serif; font-size: clamp(2.8rem, 7vw, 5rem); font-weight: 800;
+               line-height: .98; letter-spacing: -.02em; margin: 0; }
+  .tagline { display: inline-block; font-family: $mono; font-size: clamp(1rem, 2vw, 1.25rem);
+             background: $signal; padding: .2rem .55rem; margin: 1rem 0 1.5rem; }
+  .statement { max-width: 42rem; font-size: 1.2rem; }
+  .open-to { display: inline-block; font-family: $mono; font-size: .8rem; text-transform: uppercase;
+             border: 2px solid $ink; padding: .3rem .6rem; margin: 1.25rem 0 .6rem; background: #fff; }
+  .masthead-links a { font-family: $mono; font-size: .85rem; margin-right: 1rem; }
+}
+
+.lead-story {
+  display: grid; grid-template-columns: 5fr 7fr; gap: 2.5rem; align-items: start;
+  padding: 2.5rem 0; border-bottom: 3px solid $ink;
+}
+.kicker { font-family: $mono; font-size: .8rem; text-transform: uppercase; color: $signal;
+          font-weight: 700; margin-bottom: .4rem; }
+.kicker::before { content: "▲ "; }
+.lead-headline { font-size: clamp(2rem, 3.8vw, 2.9rem); line-height: 1.05; margin: 0 0 .9rem;
+  a { text-decoration: none; } }
+.standfirst { font-size: 1.2rem; color: $grey; line-height: 1.45; }
+.byline { font-family: $mono; font-size: .75rem; color: $grey; text-transform: uppercase; }
+.key-figures {
+  list-style: none; padding: 0; margin: 1.25rem 0; border-top: 3px solid $ink;
+  li { border-bottom: 1px solid $ink; padding: .6rem 0; font-size: 1rem; line-height: 1.35; }
+  strong { font-family: $mono; font-size: 1rem; background: $ink; color: $paper; padding: .05rem .4rem; margin-right: .4rem; }
+}
+.read-links a, .all-work a { font-family: $mono; font-size: .85rem; font-weight: 700; margin-right: 1.25rem; }
+.read-links a::after, .all-work a::after { content: " →"; }
+.lead-chart img { width: 100%; }
+
+.section-label { font-family: $mono !important; font-size: .9rem !important; text-transform: uppercase;
+  padding: 2.25rem 0 .75rem; margin: 0; &::before { content: "■ "; color: $signal; } }
+
+@media (max-width: 860px) { .lead-story { grid-template-columns: 1fr; gap: 1.5rem; } }
+@media (max-width: 480px) { .navbar-title { font-size: 1.05rem; } }
+
+// Home page has an empty title area: hide it so its rule does not show
+#title-block-header:empty { display: none !important; }
+main.content.column-page { margin-top: 0 !important; }
+.read-links a, .all-work a { white-space: nowrap; }

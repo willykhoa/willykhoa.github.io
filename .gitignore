@@ -5,3 +5,5 @@
 **/*.quarto_ipynb
 CLAUDE.md
 /.claude/
+/_site_brutalist/
+/_preview/

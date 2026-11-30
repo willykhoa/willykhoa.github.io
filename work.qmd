@@ -2,9 +2,9 @@
 title: "Work"
 listing:
   contents: work
-  type: grid
-  grid-columns: 2
-  fields: [title, subtitle, description]
+  type: default
+  image-placeholder: ""
+  fields: [categories, title, subtitle, description]
   sort: "date desc"
 ---
 

@@ -18,6 +18,7 @@ title: "How often do people name AI when jobs change?"
 subtitle: "How people on German-language Reddit explain changes in work, and where AI fits in"
 description: "Web version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”."
 date: 2026-11-26
+categories: [Research]
 ---
 
 EOF

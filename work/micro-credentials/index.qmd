@@ -3,6 +3,7 @@ title: "Micro-credentials for lifelong learning and employability"
 subtitle: "Policy brief drafted for Volt Europa, June 2026"
 description: "Why the EU's 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling."
 date: 2026-06-01
+categories: [Policy brief]
 ---
 
 A problem-scoping paper on why the EU's 2022 Council Recommendation on micro-credentials has

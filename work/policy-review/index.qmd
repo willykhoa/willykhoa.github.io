@@ -1,30 +1,86 @@
 ---
-title: "How I review policy papers"
-subtitle: "Policy quality review for Volt Europa, since May 2026"
-description: "The four lines of questioning I use to test draft policy papers for coherence, evidence, feasibility and relevance."
+title: "Reviewing policy documents at Volt Europa"
+subtitle: "Policy quality review, since May 2026"
+description: "What I check when I review draft policies and changes to Volt's core principles, with two examples."
 date: 2026-05-01
+categories: [Method]
 ---
 
-I review draft policy papers against a quality framework covering coherence, evidence base,
-feasibility, clarity, and social and political relevance. My approach runs along four lines
-of questioning rather than a fixed sequence. In practice the work is iterative, and findings
-at one stage send me back to an earlier one.
+Since May 2026 I have been a member of Volt Europa's policy quality review team. For each
+draft policy document I score eight criteria set by Volt, among them the problem statement,
+the goal, the evidence and how readable the text is, and I write feedback on each. The review
+ends with general feedback, where I say what the authors should fix first.
 
-**Problem definition.** Which causes and affected groups does the paper name, and which does
-it leave out? Omissions here determine the solution space available later.
+## [Method]{.section-kicker} The questions I ask of a draft
 
-**Internal coherence.** I look for contradictions between objectives, scope and measures,
-for unclear boundaries, and for definition drift, where a central term changes meaning
-between sections.
+Volt's criteria say what to assess. To review in the same way each time, I keep my own
+checklist of about thirty questions. The core questions I use to assess a draft policy are
+listed below.
 
-**Evidence base.** I check whether sources actually support the claims assigned to them,
-whether individual sources are carrying more weight than they can bear, and how well central
-claims hold against the wider research literature, including a deliberate search for
-counter-evidence.
+- **Scope.** Is the problem statement clearly defined? If a paper leaves part of the topic to
+  a later document, does it say clearly what it leaves out, and does it stick to that?
+- **Goals.** Does the paper promise outcomes that it cannot control, and do any of its goals
+  conflict with each other?
+- **Terms.** Does a key term keep the same meaning in every section?
+- **Sources.** Does one source carry a large share of the claims? Are contested findings
+  presented as settled? How many sources are behind a paywall?
+- **Causal logic.** Can the measure reach the outcome it claims on its own, or does it only
+  work together with other measures that the paper does not mention?
+- **Cost and implementation.** For each measure, who pays, and does the paper show it? Who
+  carries the measure out, and with what capacity and incentive?
+- **Two critical readers.** I read the text once as the group most affected by it would and
+  once as a citizen without expert knowledge.
+- **The last question.** If this is such a good solution, why has nobody done it already?
 
-**Feasibility and effect.** Who implements the measure, under what incentives? How do
-affected actors respond, and could that response undercut the goal? What distributional
-effects follow?
+Before I criticise a point, I also write down the strongest defence of it.
 
-Throughout, I test whether several separate findings trace back to one deeper cause, and
-whether the severity of my critique is proportionate to the maturity of the document.
+## [Example 1]{.section-kicker} A draft policy on agriculture
+
+One draft I reviewed, submitted at the end of May 2026, was a European policy on agriculture
+and food. It was one of four planned documents that split the topic, for example into
+environmental and economic aspects.
+
+One of my main objections to this draft concerned its goal. The draft aimed to make farming and food production in Europe better for the environment,
+and it promised that food would stay affordable and that producers' incomes would be secure.
+The economic side, however, was left to a later document in the series. Every environmental
+measure has an economic effect. A cap on nitrogen works through regulation, yet it raises
+costs for farms and changes their margins, and that effect decides whether the measure is
+feasible and who carries the burden. Without the economic analysis, the draft could not show
+that food would stay affordable. I suggested two options to the authors. They could include
+these economic effects, or they could state that the environmental part is provisional until
+the economic part has tested it, and drop the promise of affordable food.
+
+Behind this was a larger problem, which I asked the authors to address first. Environmental
+targets limit what is economically possible, economic limits decide which targets can be
+reached, and both depend on what society accepts. If each of the four documents only
+optimises its own part, the series can end up with policies that contradict each other.
+
+On the evidence, one source carried about 12 of the draft's empirical claims, around 42
+percent, so much of the argument depended on a single source, which was not freely available
+online.
+
+## [Example 2]{.section-kicker} Amendments to Volt's core principles
+
+Volt's touchstones are short statements of its core principles, and they can be amended
+between Volt's General Assemblies. In autumn 2026 I reviewed such amendments. For each one
+I checked whether its concept made sense, whether another touchstone already covered it,
+whether it overlapped with or contradicted other touchstones, and whether the wording was
+short and clear. Many amendments used concepts from political science that I had to work
+through before I could judge them. When one amendment proposed adding the concept of liberty,
+for example, I checked whether other touchstones already expressed it in another form.
+Freedom is already part of the touchstones, so I also had to work out whether liberty means
+something different from it. Where I saw a problem, for example wording
+that would limit what Volt can propose in its policies or stand for, I explained it to the
+authors and worked with them on the version they wanted to submit.
+
+## [Current work]{.section-kicker} Old policies in a new format
+
+Volt is now moving its existing policies into a new, common format. The old documents are
+taken apart into their smaller elements, and elements on the same topic are put together
+again, so policy measures and problem statements from different policies end up in the same
+document. I am reviewing some of these new documents to check whether they still make sense
+together, for example whether any of the measures or problem statements contradict each
+other.
+
+The [micro-credentials brief](../micro-credentials/index.qmd) is a policy paper of my own,
+written in the same months.

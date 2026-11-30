@@ -1,0 +1,67 @@
+---
+pagetitle: "Willy Khoa Nguyen"
+page-layout: full
+listing:
+  id: more-work
+  contents:
+    - work/micro-credentials/index.qmd
+    - work/policy-review/index.qmd
+    - work/measurement/index.qmd
+  type: default
+  fields: [title, subtitle, description]
+  sort: false
+  image-placeholder: ""
+---
+
+::::: {.home}
+
+:::: {.masthead}
+<p class="site-name" role="heading" aria-level="1">Willy Khoa Nguyen</p>
+
+<p class="tagline">Capable of more than we’re told.</p>
+
+::: {.statement}
+Education is the strongest lever we have for a good life and a working democracy, if
+everyone has access to it, in school and long after. Good education gives people trust in
+their own abilities and the confidence that they can grow into whatever comes next. AI will not
+be the last upheaval in how we live and work. I study how people respond to such change, and
+what education can do so that people, and democracy with them, come out of it stronger.
+:::
+
+<p class="open-to">Open to research and policy roles in education and skills.</p>
+
+<p class="masthead-links"><a href="about.qmd">About me</a> <a href="https://linkedin.com/in/willykhoanguyen/">LinkedIn</a></p>
+::::
+
+:::: {.lead-story}
+::: {.lead-text}
+<p class="kicker">Featured research</p>
+
+<h2 class="lead-headline"><a href="work/ai-narratives/index.qmd">How often do people name AI when jobs change?</a></h2>
+
+<p class="standfirst">An analysis of German-language Reddit, 2019–2026: AI has become a regular explanation for changes in work, but most explanations name other causes, and first-hand reports hardly ever name AI.</p>
+
+<p class="byline">By Willy Khoa Nguyen · November 2026</p>
+
+<ul class="key-figures">
+<li><strong>1 in 7</strong> explanations of job changes name AI as a cause since ChatGPT's release</li>
+<li><strong>40%</strong> name firms' decisions, the most common cause</li>
+<li><strong>0 of 231</strong> first-hand reports of a change in someone's job named AI</li>
+</ul>
+
+<p class="read-links"><a href="work/ai-narratives/index.qmd">Read the article</a> <a href="work/ai-narratives/PAPER_v6_final.pdf">Full paper (PDF, 47 pages)</a></p>
+:::
+
+::: {.lead-chart}
+![](work/ai-narratives/article_figures/causes_named.png){fig-alt="Bar chart: share of narratives naming each cause of a change in employment since December 2022. Firms' decisions 40.2%, the economy 24.4%, AI 14.0%, labour supply 12.2%, policy 8.5%."}
+:::
+::::
+
+<h2 class="section-label">More work</h2>
+
+::: {#more-work}
+:::
+
+<p class="all-work"><a href="work.qmd">All work</a></p>
+
+:::::

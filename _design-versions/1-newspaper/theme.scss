@@ -1,0 +1,100 @@
+/*-- scss:defaults --*/
+// Editorial design: newspaper principles. Black on white, hairline rules, no cards,
+// no buttons, no rounded corners. Serif (Newsreader) for reading, sans (Libre Franklin)
+// for labels. Fonts are self-hosted (fonts/fonts.css).
+
+$ink:    #121212;
+$grey:   #5c5c5c;
+$rule:   #d9d9d9;
+$accent: #9e1b1b;   // one restrained colour, close to the red AI bar in the chart
+
+$body-color: $ink;
+$link-color: $ink;
+$primary: $ink;
+$font-family-sans-serif: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Newsreader", Georgia, serif;
+$font-family-base: "Newsreader", Georgia, serif;
+$font-size-base: 1.125rem;
+$line-height-base: 1.6;
+$headings-font-weight: 600;
+$border-radius: 0;
+$navbar-bg: #ffffff;
+$navbar-fg: $ink;
+$navbar-hl: $accent;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+
+$sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+
+a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: $accent; }
+h1, h2, h3 { letter-spacing: -0.01em; }
+h2 { border-bottom: none !important; }
+
+.navbar { border-bottom: 1px solid $ink; box-shadow: none; }
+.navbar-title { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.3rem; }
+.navbar .nav-link { font-family: $sans; font-size: .85rem; font-weight: 500; }
+.nav-footer { border-top: 1px solid $ink; font-family: $sans; font-size: .8rem; }
+
+main.content { max-width: 720px; }
+.quarto-title .title { font-size: 2.6rem; line-height: 1.1; }
+.quarto-title .subtitle { font-family: "Newsreader", Georgia, serif; font-style: italic;
+  color: $grey; font-size: 1.3rem; }
+#title-block-header .quarto-title-meta { display: none !important; }
+.quarto-figure figcaption { display: none; }
+figure img, p > img { border: none; }
+
+// Work page and home "More work": a plain list separated by hairlines
+.quarto-listing-default .quarto-post {
+  display: block !important;
+  border-bottom: 1px solid $rule !important; padding: 1.25rem 0;
+  .thumbnail, .metadata { display: none !important; }
+  .body { flex: 1 1 auto; max-width: 46rem; }
+  .listing-title, h3 { font-family: "Newsreader", Georgia, serif; font-size: 1.35rem; margin-bottom: .2rem; }
+  .listing-subtitle { font-family: $sans; font-size: .8rem; color: $grey; text-transform: uppercase; letter-spacing: .05em; }
+  .listing-description { color: $ink; font-size: 1rem; margin-top: .4rem; }
+}
+
+// ---- Home ----
+main.content.column-page { max-width: none; }
+.home { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+
+.masthead {
+  text-align: center; padding: 3rem 0 2.25rem;
+  border-bottom: 3px double $ink;
+  .site-name { font-family: "Newsreader", Georgia, serif; font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 600; margin: 0; line-height: 1.05; }
+  .tagline { font-style: italic; font-size: clamp(1.4rem, 3vw, 1.9rem); color: $ink; margin: .5rem 0 1.5rem; }
+  .statement { max-width: 40rem; margin: 0 auto; font-size: 1.15rem; text-align: left; }
+  .open-to { font-family: $sans; font-size: .85rem; font-weight: 600; letter-spacing: .04em;
+             text-transform: uppercase; margin: 1.5rem 0 .5rem; }
+  .masthead-links a { font-family: $sans; font-size: .9rem; margin: 0 .75rem; }
+}
+
+.lead-story {
+  display: grid; grid-template-columns: 5fr 7fr; gap: 2.75rem;
+  padding: 2.5rem 0; border-bottom: 1px solid $ink;
+}
+.kicker { font-family: $sans; font-size: .78rem; font-weight: 700; letter-spacing: .08em;
+          text-transform: uppercase; color: $accent; margin-bottom: .5rem; }
+.lead-headline { font-size: clamp(1.9rem, 3.5vw, 2.6rem); line-height: 1.1; margin: 0 0 .9rem;
+  a { text-decoration: none; } a:hover { text-decoration: underline; color: $ink; } }
+.standfirst { font-size: 1.2rem; color: $grey; line-height: 1.45; }
+.byline { font-family: $sans; font-size: .8rem; color: $grey; margin: .75rem 0 1.25rem; }
+.key-figures {
+  list-style: none; padding: 0; margin: 0 0 1.25rem; border-top: 1px solid $rule;
+  li { border-bottom: 1px solid $rule; padding: .6rem 0; font-size: 1rem; line-height: 1.35; }
+  strong { font-family: $sans; font-weight: 800; font-size: 1.05rem; margin-right: .35rem; }
+}
+.read-links a, .all-work a { font-family: $sans; font-size: .9rem; font-weight: 600; margin-right: 1.25rem; }
+.read-links a::after, .all-work a::after { content: " →"; }
+.lead-chart img { width: 100%; }
+
+.section-label { font-family: $sans !important; font-size: .8rem !important; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid $ink !important;
+  padding: 2rem 0 .5rem; margin-bottom: 0; }
+
+@media (max-width: 860px) {
+  .lead-story { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 480px) { .navbar-title { font-size: 1.05rem; } }

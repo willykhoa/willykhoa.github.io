@@ -1,26 +1,35 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - fonts/
 
 website:
-  title: "Willy Khoa Nguyễn"
+  title: "Willy Khoa Nguyen"
   site-url: https://willykhoa.github.io
+  search: false
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
+    right:
       - href: work.qmd
         text: Work
       - href: about.qmd
         text: About
       - href: contact.qmd
         text: Contact
+      - icon: linkedin
+        href: https://linkedin.com/in/willykhoanguyen/
+        aria-label: LinkedIn
   page-footer:
-    center: "© 2026 Willy Khoa Nguyễn"
+    left: "© 2026 Willy Khoa Nguyen"
+    right:
+      - icon: linkedin
+        href: https://linkedin.com/in/willykhoanguyen/
+        aria-label: LinkedIn
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
+    # "default" = plain Bootstrap. Never use Bootswatch themes (e.g. cosmo): they load Google Fonts.
+    theme: [default, theme-editorial.scss]
+    css: fonts/fonts.css
     lang: en
     toc: false

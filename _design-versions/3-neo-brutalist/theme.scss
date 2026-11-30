@@ -1,0 +1,131 @@
+/*-- scss:defaults --*/
+// Neo-brutalist / terminal design: monospace, exposed grid, thick black borders,
+// hard offset shadows, monochrome with one signal colour, no rounded corners.
+// Long article text uses Libre Franklin so it stays readable.
+
+$ink:    #0a0a0a;
+$paper:  #f4f3ee;
+$signal: #ff4d00;   // safety orange
+$grid:   rgba(10, 10, 10, .06);
+
+$mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $ink;
+$primary: $ink;
+$font-family-sans-serif: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: $mono;
+$headings-font-weight: 700;
+$font-size-base: 1.05rem;
+$line-height-base: 1.6;
+$border-radius: 0;
+$navbar-bg: $ink;
+$navbar-fg: $paper;
+$navbar-hl: $signal;
+$footer-bg: $ink;
+
+/*-- scss:rules --*/
+
+body {
+  background-color: $paper;
+  background-image:
+    linear-gradient($grid 1px, transparent 1px),
+    linear-gradient(90deg, $grid 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+h1, h2, h3, .navbar, .nav-footer, .kicker, .byline, .open-to, .tagline { font-family: $mono; }
+h2 { border-bottom: none !important; text-transform: uppercase; letter-spacing: .02em; }
+a { text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: $signal; color: $ink; text-decoration: none; }
+
+.navbar { border-bottom: 3px solid $ink; }
+.navbar-title { font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.navbar-title::before { content: "> "; color: $signal; }
+.navbar .nav-link { text-transform: uppercase; font-size: .85rem; }
+.nav-footer { color: $paper; font-size: .8rem; a { color: $paper; } }
+
+// Article pages: content in a white "window" with a thick border
+main.content { max-width: 760px; background: #fff; border: 3px solid $ink;
+  box-shadow: 8px 8px 0 $ink; padding: 2rem 2.25rem !important; margin-top: 2rem; margin-bottom: 3rem; }
+.quarto-title .title { font-size: 2.1rem; text-transform: uppercase; line-height: 1.15; }
+.quarto-title .subtitle { font-family: $mono; font-size: 1rem; color: #444; }
+#title-block-header .quarto-title-meta { display: none !important; }
+.quarto-figure figcaption { display: none; }
+figure img, p > img { border: 2px solid $ink; }
+
+// Lists of work: bordered blocks with hard shadows
+.quarto-listing-default .quarto-post {
+  display: block !important; background: #fff; border: 3px solid $ink !important;
+  box-shadow: 6px 6px 0 $ink; padding: 1.1rem 1.3rem; margin-bottom: 1.4rem;
+  transition: transform .08s, box-shadow .08s;
+  .thumbnail, .metadata { display: none !important; }
+  .listing-title, h3 { font-family: $mono; font-size: 1.1rem; text-transform: uppercase; margin-bottom: .3rem; }
+  .listing-subtitle { font-family: $mono; font-size: .8rem; color: $signal; font-weight: 700; }
+  .listing-description { font-size: .95rem; margin-top: .4rem; }
+  &:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 $signal; }
+}
+
+// ---- Home ----
+main.content.column-page { max-width: none; background: transparent; border: none;
+  box-shadow: none; padding: 0 !important; margin-top: 0; }
+.home { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+
+.masthead {
+  background: #fff; border: 3px solid $ink; box-shadow: 10px 10px 0 $ink;
+  padding: 2.25rem 2.25rem 2rem; margin-bottom: 3rem;
+  .site-name { font-family: $mono; font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 800;
+               text-transform: uppercase; line-height: 1; margin: 0; letter-spacing: -.02em; }
+  .tagline { display: inline-block; background: $signal; color: $ink; font-weight: 700;
+             font-size: clamp(1.1rem, 2.5vw, 1.5rem); padding: .2rem .6rem; margin: 1rem 0 1.5rem; }
+  .tagline::before { content: "$ "; }
+  .statement { max-width: 44rem; font-size: 1.1rem; }
+  .open-to { display: inline-block; border: 2px solid $ink; padding: .35rem .7rem;
+             font-size: .85rem; font-weight: 700; text-transform: uppercase; margin: 1.25rem 0 .75rem; }
+  .open-to::before { content: "● "; color: #1a9e3f; }
+  .masthead-links a { font-family: $mono; font-weight: 700; margin-right: 1rem; }
+  .masthead-links a::before { content: "["; } .masthead-links a::after { content: "]"; }
+}
+
+// The featured study as an old operating-system window
+.lead-story {
+  position: relative; background: #fff; border: 3px solid $ink; box-shadow: 10px 10px 0 $ink;
+  display: grid; grid-template-columns: 5fr 7fr; gap: 2rem; padding: 3.6rem 2rem 2rem; margin-bottom: 3rem;
+}
+.lead-story::before {
+  content: "featured_research.txt"; position: absolute; top: 0; left: 0; right: 0;
+  background: $ink; color: $paper; font-family: $mono; font-size: .85rem; padding: .45rem .9rem;
+}
+.lead-story::after {
+  content: "[_] [□] [×]"; position: absolute; top: .45rem; right: .9rem;
+  color: $paper; font-family: $mono; font-size: .85rem;
+}
+.kicker { font-size: .8rem; font-weight: 700; text-transform: uppercase; color: $signal; margin-bottom: .4rem; }
+.lead-headline { font-family: $mono; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.15;
+  text-transform: uppercase; margin: 0 0 .9rem; a { text-decoration: none; } }
+.standfirst { font-size: 1.05rem; }
+.byline { font-size: .8rem; color: #555; }
+.key-figures {
+  list-style: none; padding: 0; margin: 1rem 0 1.25rem; border: 2px solid $ink;
+  li { padding: .55rem .75rem; border-bottom: 2px solid $ink; font-size: .95rem; line-height: 1.35; }
+  li:last-child { border-bottom: none; }
+  strong { font-family: $mono; font-size: 1.15rem; margin-right: .4rem; background: $ink; color: $paper; padding: 0 .35rem; }
+}
+.read-links a, .all-work a {
+  display: inline-block; font-family: $mono; font-weight: 700; text-transform: uppercase; font-size: .85rem;
+  border: 2px solid $ink; padding: .45rem .8rem; margin: 0 .6rem .6rem 0; text-decoration: none;
+  box-shadow: 4px 4px 0 $ink; background: #fff;
+}
+.read-links a:hover, .all-work a:hover { background: $signal; }
+.lead-chart img { width: 100%; }
+
+.section-label { font-family: $mono !important; font-size: 1rem !important; margin: 0 0 1.25rem;
+  &::before { content: "## "; color: $signal; } }
+
+@media (max-width: 860px) {
+  .lead-story { grid-template-columns: 1fr; padding: 3.4rem 1.25rem 1.5rem; }
+  .masthead { padding: 1.5rem 1.25rem; }
+  main.content { padding: 1.25rem !important; }
+}
+@media (max-width: 480px) { .navbar-title { font-size: .95rem; } }

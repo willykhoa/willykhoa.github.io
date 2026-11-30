@@ -1,0 +1,102 @@
+/*-- scss:defaults --*/
+// Bold broadsheet: principles of British broadsheets. A dark masthead band,
+// heavy serif headlines, coloured "section" bars above each block, large coloured
+// figures, Franklin for labels. Own colours, not any paper's brand colours.
+
+$ink:    #121212;
+$navy:   #13294b;
+$red:    #b3261e;
+$sky:    #dce6f2;
+$grey:   #5a5a5a;
+$rule:   #dcdcdc;
+$serif:  "Newsreader", Georgia, serif;
+$sans:   "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+
+$body-color: $ink;
+$link-color: $navy;
+$primary: $navy;
+$font-family-base: $serif;
+$font-family-sans-serif: $sans;
+$headings-font-family: $serif;
+$headings-font-weight: 800;
+$font-size-base: 1.1rem;
+$line-height-base: 1.6;
+$border-radius: 0;
+$navbar-bg: $navy;
+$navbar-fg: #ffffff;
+$navbar-hl: #ffd166;
+$footer-bg: $navy;
+
+/*-- scss:rules --*/
+
+a { text-underline-offset: 3px; }
+h2 { border-bottom: none !important; }
+.navbar-title { font-family: $serif; font-weight: 800; font-size: 1.3rem; }
+.navbar .nav-link { font-family: $sans; font-weight: 600; font-size: .9rem; }
+.nav-footer { color: #fff; font-family: $sans; font-size: .8rem; a { color: #fff; } }
+
+main.content { max-width: 720px; }
+#title-block-header { border-top: 6px solid $red; padding-top: 1rem; }
+.quarto-title .title { font-size: 2.6rem; line-height: 1.08; }
+.quarto-title .subtitle { color: $grey; font-size: 1.25rem; }
+#title-block-header .quarto-title-meta { display: none !important; }
+.quarto-figure figcaption { display: none; }
+
+.quarto-listing-default .quarto-post {
+  display: block !important; border-top: 4px solid $navy; padding: .9rem 0 1.4rem;
+  .thumbnail, .metadata { display: none !important; }
+  .listing-title, h3 { font-family: $serif; font-weight: 800; font-size: 1.35rem; margin-bottom: .2rem; }
+  .listing-subtitle { font-family: $sans; font-weight: 700; font-size: .85rem; color: $red; }
+  .listing-description { font-size: 1rem; margin-top: .35rem; color: $ink; }
+}
+
+// ---- Home ----
+main.content.column-page { max-width: none; padding-top: 0 !important; }
+.home { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+
+.masthead {
+  // full-width navy band behind the masthead
+  position: relative; color: #fff; padding: 3rem 0 2.5rem; margin-bottom: 2.5rem;
+  &::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw;
+              transform: translateX(-50%); background: $navy; z-index: -1; }
+  .site-name { font-family: $serif; font-weight: 800; font-size: clamp(2.6rem, 6.5vw, 4.6rem);
+               line-height: 1; margin: 0; letter-spacing: -.02em; }
+  .tagline { font-family: $serif; font-style: italic; font-size: clamp(1.3rem, 2.8vw, 1.9rem);
+             color: #ffd166; margin: .6rem 0 1.5rem; }
+  .statement { max-width: 44rem; font-size: 1.15rem; color: #e9eef6; }
+  .open-to { display: inline-block; font-family: $sans; font-weight: 700; font-size: .85rem;
+             background: #ffd166; color: $navy; padding: .3rem .7rem; margin: 1.5rem 0 .6rem; }
+  .masthead-links a { font-family: $sans; font-weight: 600; color: #fff; margin-right: 1.25rem; }
+}
+main.content.column-page, .home { position: relative; z-index: 0; }
+
+.lead-story {
+  display: grid; grid-template-columns: 5fr 7fr; gap: 2.5rem; align-items: start;
+  border-top: 6px solid $red; padding: 1.25rem 0 2.5rem;
+}
+.kicker { font-family: $sans; font-weight: 800; font-size: .9rem; color: $red; margin-bottom: .35rem; }
+.lead-headline { font-size: clamp(2rem, 3.8vw, 2.9rem); line-height: 1.05; margin: 0 0 .9rem;
+  a { color: $ink; text-decoration: none; } a:hover { text-decoration: underline; } }
+.standfirst { font-size: 1.2rem; color: $grey; line-height: 1.45; }
+.byline { font-family: $sans; font-size: .8rem; font-weight: 600; color: $grey; }
+.key-figures {
+  list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: .75rem;
+  li { background: $sky; padding: .75rem 1rem; font-size: 1rem; line-height: 1.35; }
+  strong { display: block; font-family: $serif; font-weight: 800; font-size: 1.9rem; color: $red; line-height: 1.1; }
+}
+.read-links a, .all-work a { font-family: $sans; font-weight: 700; font-size: .95rem; margin-right: 1.25rem; }
+.read-links a::after, .all-work a::after { content: " →"; }
+.lead-chart img { width: 100%; }
+
+.section-label { font-family: $sans !important; font-weight: 800; font-size: 1.1rem !important;
+  color: $navy; padding: 1rem 0 .5rem; margin: 0; }
+
+@media (max-width: 860px) { .lead-story { grid-template-columns: 1fr; gap: 1.25rem; } }
+@media (max-width: 480px) { .navbar-title { font-size: 1.05rem; } }
+
+// Home page has an empty title area: hide it so its rule does not show
+#title-block-header:empty { display: none !important; }
+main.content.column-page { margin-top: 0 !important; }
+.read-links a, .all-work a { white-space: nowrap; }
+// The full-width band must not cause sideways scrolling
+html, body { overflow-x: clip; }

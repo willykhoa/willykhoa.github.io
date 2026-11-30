@@ -3,6 +3,7 @@ title: "Method note: measuring performance when the setting distorts the number"
 subtitle: "Fitness Lifestyle Group Vietnam, 2016–2018"
 description: "Separating trainer performance from time slot and programme popularity, and what that adjustment could not fix."
 date: 2018-01-01
+categories: [Method note]
 ---
 
 **The problem.** Trainers were assessed on class attendance. But a 6 p.m. class fills up on
