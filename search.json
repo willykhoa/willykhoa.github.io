@@ -35,55 +35,6 @@
     "text": "Current work Old policies in a new format\nVolt is now moving its existing policies into a new, common format. The old documents are taken apart into their smaller elements, and elements on the same topic are put together again, so policy measures and problem statements from different policies end up in the same document. I am reviewing some of these new documents to check whether they still make sense together, for example whether any of the measures or problem statements contradict each other.\nThe micro-credentials brief is a policy paper of my own, written in the same months."
   },
   {
-    "objectID": "work/measurement/index.html",
-    "href": "work/measurement/index.html",
-    "title": "Method note: measuring performance when the setting distorts the number",
-    "section": "",
-    "text": "The problem. Trainers were assessed on class attendance. But a 6 p.m. class fills up on foot traffic alone, a 10 a.m. class does not, and a trend programme draws people regardless of who teaches it. The measure was confounded (distorted by outside factors) by time slot and programme popularity.\nThe approach. A weighted adjustment separated performance from the setting:\n\\[\\text{Adjusted score} = \\frac{\\text{Attendance}}{\\text{Capacity}} \\times \\frac{\\text{Time-slot multiplier}}{W_p}\\]\nwhere the time-slot multiplier weights how hard a slot is to fill and \\(W_p\\) neutralises the pull of popular programmes. Weights started from studio leads’ judgement and were revised against longitudinal attendance data.\nWhat it could not fix. The weights encode management’s view of what counts as performance, so the model removes one bias by introducing another. The check was partly circular, because the weights were revised on the same attendance data they were meant to correct. Single organisation, no control group: the structure of the problem generalises, the coefficients do not."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Five years in commercial research in Cologne, most recently as project manager: over a hundred secondary research projects across energy, automotive, banking and insurance, healthcare and education. The work meant tracking regulatory and macroeconomic developments, conducting expert interviews, and condensing findings into briefings and decision papers.\nSince 2026, volunteer work with Volt Europa as a policy quality reviewer and co-lead of its health policy community.\nM.Sc. Economics, University of Cologne (behavioural economics, market and mechanism design). Master’s thesis on optimal dynamic matching in markets without prices, such as kidney exchange (2021)."
-  },
-  {
-    "objectID": "about.html#methods-and-tools",
-    "href": "about.html#methods-and-tools",
-    "title": "About",
-    "section": "Methods and tools",
-    "text": "Methods and tools\nR (working knowledge: tidyverse, ggplot2); regression, structural equation modelling, factor and multilevel analysis (coursework); Orbis, Factiva, Eikon, Crunchbase; Elicit, NotebookLM."
-  },
-  {
-    "objectID": "about.html#languages",
-    "href": "about.html#languages",
-    "title": "About",
-    "section": "Languages",
-    "text": "Languages\nVietnamese (native), English (near-native), German (full professional proficiency)."
-  },
-  {
-    "objectID": "work.html",
-    "href": "work.html",
-    "title": "Work",
-    "section": "",
-    "text": "Work samples on how people and education systems adapt to changes in work, and the methods I use for it.\n\n\n\n\n\n\n\n\n\nHow often do people name AI when jobs change?\n\n\nHow people on German-language Reddit explain changes in work, and where AI fits in\n\n\n\nResearch\n\n\n\n\nWeb version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”.\n\n\n\n\n\n\n\n\n\n\nMicro-credentials for lifelong learning and employability\n\n\nPolicy brief drafted for Volt Europa, June 2026\n\n\n\nPolicy brief\n\n\n\n\nWhy the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.\n\n\n\n\n\n\n\n\n\n\nReviewing policy documents at Volt Europa\n\n\nPolicy quality review, since May 2026\n\n\n\nMethod\n\n\n\n\nWhat I check when I review draft policies and changes to Volt’s core principles, with two examples.\n\n\n\n\n\n\n\n\n\n\nMethod note: measuring performance when the setting distorts the number\n\n\nFitness Lifestyle Group Vietnam, 2016–2018\n\n\n\nMethod note\n\n\n\n\nSeparating trainer performance from time slot and programme popularity, and what that adjustment could not fix.\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "The best way to reach me is on LinkedIn."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Willy Khoa Nguyen",
-    "section": "",
-    "text": "Willy Khoa Nguyen\n\n\nCapable of more than we’re told.\n\n\nEducation is the strongest lever we have for a good life and a working democracy, if everyone has access to it, in school and long after. Good education gives people trust in their own abilities and the confidence that they can grow into whatever comes next. AI will not be the last upheaval in how we live and work. I study how people respond to such change, and what education can do so that people, and democracy with them, come out of it stronger.\n\nI’m open to research and policy roles in education and skills. More about me · LinkedIn\n\n\n\n\nLatest research · November 2026\n\n\nHow often do people name AI when jobs change?\n\nI studied how people on German-language Reddit explained changes in work between 2019 and 2026. Since ChatGPT’s release, one in seven of those explanations names AI as a cause. Firms’ decisions (40%) and the economy (24%) come up far more often, and none of 231 first-hand accounts of a changed job named AI.\nRead the article · Full paper (PDF, 47 pages)\n\n\n\n\n\n\nMore work\n\n\n\n\n\n\nMicro-credentials for lifelong learning and employability\n\n\nPolicy brief drafted for Volt Europa, June 2026\n\n\n\nPolicy brief\n\n\n\n\nWhy the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.\n\n\n\n\n\n\n\n\n\n\nReviewing policy documents at Volt Europa\n\n\nPolicy quality review, since May 2026\n\n\n\nMethod\n\n\n\n\nWhat I check when I review draft policies and changes to Volt’s core principles, with two examples.\n\n\n\n\n\n\n\n\n\n\nMethod note: measuring performance when the setting distorts the number\n\n\nFitness Lifestyle Group Vietnam, 2016–2018\n\n\n\nMethod note\n\n\n\n\nSeparating trainer performance from time slot and programme popularity, and what that adjustment could not fix.\n\n\n\n\n\n\n\n\nNo matching items\n\nSee all work"
-  },
-  {
     "objectID": "work/ai-narratives/index.html",
     "href": "work/ai-narratives/index.html",
     "title": "How often do people name AI when jobs change?",
@@ -131,6 +82,48 @@
     "title": "How often do people name AI when jobs change?",
     "section": "What this suggests for policy",
     "text": "What this suggests for policy\nThree implications follow, within the limits of a single study of online communities.\n\nAgreeing with a survey statement about AI is different from naming AI unprompted. High agreement with survey statements that AI will destroy jobs does not show that AI is the explanation people give in their own words. Policy that responds to public worry about AI should measure that worry in both ways, with closed and with open questions.\nCareers guidance could say more about changing tasks and new jobs. In these communities, AI narratives are mostly about jobs being lost, while changing tasks and new jobs rarely appear. A belief that AI will replace people might also lead to a general sense of helplessness, which in turn might reduce the willingness to retrain or to rethink important decisions about education. Whether such narratives actually change people’s choices is a hypothesis for an experiment, not something this study can show.\nKeyword searches and AI coders need checking. The keyword search found only about four in ten of the relevant posts. Measured over all posts, AI’s share among the narratives is 17.4% rather than 14.0%. The language model that coded the texts also saw causes where I saw none. Anyone who monitors public opinion on social media with these tools should measure how often the tools err.\n\n\nHow I did it\nData. Complete post archives of six German-language subreddits (789,879 posts, January 2019 to September 2026). 27,611 posts contain at least one keyword about employment or AI.\nSamples. Three random samples, each drawn once with a recorded seed before any post was read. They comprise 8,070 posts with an employment keyword (for how often AI is named), 3,600 posts with an AI keyword (for what AI narratives say), and 2,455 posts without any keyword (to measure what the keyword search misses). Weights carry the results from the posts read to all the posts each sample was drawn from.\nCoding with a language model. A large language model (Claude Opus 5.5) coded every post and comment against a written codebook adapted from Andre et al. I wrote the codebook with the model, decided every question about its rules and logged each revision.\nMy blind checks. I coded random samples myself without seeing the model’s codes. In the final check of 180 units, agreement on whether a post states a cause at all was low (Krippendorff’s α = .43). In 50 of the 51 disagreements, the model saw a cause and I did not. Because the model over-detects causes other than AI, correcting for this error raises AI’s share among narratives, from 14.0% to 15.4% (95% interval 9.8% to 26.2%). The paper reports both figures.\nLimits. Reddit users are a self-selected group, and the communities were chosen by hand. Many Reddit posts ask for advice or describe personal problems, which may explain why firms’ decisions are named so often as a cause of changes in employment. The results describe what is written in these communities, not what people in Germany believe.\n\nRead the full paper (PDF, 47 pages), with the methods, all tables, the reliability checks and a list of every change made to the analysis plans.\nSource cited beyond the paper. Schwarz, N., and Oyserman, D. (2001). Asking questions about behavior: Cognition, communication, and questionnaire construction. American Journal of Evaluation, 22(2), 127–160.\nNo Reddit post is quoted in this article."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Willy Khoa Nguyen",
+    "section": "",
+    "text": "Willy Khoa Nguyen\n\n\nCapable of more than we’re told.\n\n\nEducation is the strongest lever we have for a good life and a working democracy, if everyone has access to it, in school and long after. Good education gives people trust in their own abilities and the confidence that they can grow into whatever comes next. AI will not be the last upheaval in how we live and work. I study how people respond to such change, and what education can do so that people, and democracy with them, come out of it stronger.\n\nI’m open to research and policy roles in education and skills. More about me · LinkedIn\n\n\n\n\nLatest research · November 2026\n\n\nHow often do people name AI when jobs change?\n\nI studied how people on German-language Reddit explained changes in work between 2019 and 2026. Since ChatGPT’s release, one in seven of those explanations names AI as a cause. Firms’ decisions (40%) and the economy (24%) come up far more often, and none of 231 first-hand accounts of a changed job named AI.\nRead the article · Full paper (PDF, 47 pages)\n\n\n\n\n\n\nMore work\n\n\n\n\n\n\nMicro-credentials for lifelong learning and employability\n\n\nPolicy brief drafted for Volt Europa, June 2026\n\n\n\nPolicy brief\n\n\n\n\nWhy the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.\n\n\n\n\n\n\n\n\n\n\nReviewing policy documents at Volt Europa\n\n\nPolicy quality review, since May 2026\n\n\n\nMethod\n\n\n\n\nWhat I check when I review draft policies and changes to Volt’s core principles, with two examples.\n\n\n\n\n\n\n\n\nNo matching items\n\nSee all work"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "The best way to reach me is on LinkedIn."
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "Work",
+    "section": "",
+    "text": "Work samples on how people and education systems adapt to changes in work, and the methods I use for it.\n\n\n\n\n\n\n\n\n\nHow often do people name AI when jobs change?\n\n\nHow people on German-language Reddit explain changes in work, and where AI fits in\n\n\n\nResearch\n\n\n\n\nWeb version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”.\n\n\n\n\n\n\n\n\n\n\nMicro-credentials for lifelong learning and employability\n\n\nPolicy brief drafted for Volt Europa, June 2026\n\n\n\nPolicy brief\n\n\n\n\nWhy the EU’s 2022 recommendation on micro-credentials has not yet delivered portable, affordable, employer-trusted reskilling.\n\n\n\n\n\n\n\n\n\n\nReviewing policy documents at Volt Europa\n\n\nPolicy quality review, since May 2026\n\n\n\nMethod\n\n\n\n\nWhat I check when I review draft policies and changes to Volt’s core principles, with two examples.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Five years in commercial research in Cologne, most recently as project manager: over a hundred secondary research projects across energy, automotive, banking and insurance, healthcare and education. The work meant tracking regulatory and macroeconomic developments, conducting expert interviews, and condensing findings into briefings and decision papers.\nSince 2026, volunteer work with Volt Europa as a policy quality reviewer and co-lead of its health policy community.\nM.Sc. Economics, University of Cologne (behavioural economics, market and mechanism design). Master’s thesis on optimal dynamic matching in markets without prices, such as kidney exchange (2021)."
+  },
+  {
+    "objectID": "about.html#methods-and-tools",
+    "href": "about.html#methods-and-tools",
+    "title": "About",
+    "section": "Methods and tools",
+    "text": "Methods and tools\nR (working knowledge: tidyverse, ggplot2); regression, structural equation modelling, factor and multilevel analysis (coursework); Orbis, Factiva, Eikon, Crunchbase; Elicit, NotebookLM."
+  },
+  {
+    "objectID": "about.html#languages",
+    "href": "about.html#languages",
+    "title": "About",
+    "section": "Languages",
+    "text": "Languages\nVietnamese (native), English (near-native), German (full professional proficiency)."
   },
   {
     "objectID": "work/micro-credentials/index.html",
