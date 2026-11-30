@@ -1,0 +1,82 @@
+---
+title: "How often do people name AI when jobs change?"
+subtitle: "How people on German-language Reddit explain changes in work, and where AI fits in"
+description: "Web version of the paper “Is AI blamed for changes in work? Causal narratives in German-language Reddit, 2019–2026”."
+date: 2026-11-26
+---
+
+
+
+Surveys find that many people in Germany expect artificial intelligence to cost jobs. In spring 2024, 53% agreed that robots and AI will make more jobs disappear than they create; across the European Union the figure was 66%. In 2025, 14% of employed people in Germany said an AI could completely replace them in their job.
+
+But a survey question already prompts people to think about AI as part of their answer. It cannot show whether AI comes to mind when people explain, unprompted, why someone lost a job, why a firm stopped hiring or why a sector cannot find staff. This study measures how often people name AI when they explain such changes in their own words.
+
+## Why the explanations people use matter
+
+My core interest is how people respond to changes in the labour market, in particular their mindset, their resilience, and the choices they make about education, training and employability. Those choices depend partly on what people believe about themselves and about the world, for example about what drives the labour market. Research on inflation by Andre and colleagues shows that the explanation a household holds about inflation shapes what it expects to happen next. If the same is true for work, then a belief that AI is taking the jobs could change what people choose to study, which training adults take up and how people look for work, whether or not AI has touched their own job.
+
+## What I measured
+
+I analysed posts from six German-language communities on Reddit where people discuss working life, vocational training, university studies, computer science, personal finance and general news, from January 2019 to September 2026. When a post explained a change in employment, I recorded the causes it named and the outcomes it attributed to them. I call such a causal account a **narrative** when it is a general claim or belief, as opposed to a first-hand report of what happened to the author. A narrative can contain several cause-and-effect links, such as AI leading to job losses.
+
+The key design choice concerns the main sample. To measure how often AI is named, I drew it from posts that contain a word about employment (such as *Stellenabbau*, job cuts, or *Arbeitsmarkt*, labour market), with no AI word in the search. AI is therefore counted only when an author brings it up, alongside any other explanation.
+
+## AI is one explanation among several, not the leading one
+
+Since the release of ChatGPT, **one in seven** narratives about employment names AI as a cause (14.0%, 38 of 271 narratives; 95% confidence interval 10.1% to 18.7%). Before ChatGPT, it was 2.6%, based on just two narratives (2 of 77).
+
+![Which causes people name when they explain a change in employment](article_figures/causes_named.png)
+
+*Share of narratives naming each cause, employment posts since December 2022. A narrative can name more than one cause.*
+
+Firms' decisions (40%) and the state of the economy (24%) are named clearly more often. Labour supply and policy are named about as often as AI. AI has become a regular explanation for changes in employment, but most narratives name other causes.
+
+This does not contradict the surveys. A closed question already makes the answer more salient in the mind of the respondents while unprompted writing avoids this reminder. Hence, an answer offered in a list is chosen more often than it is named spontaneously (Schwarz and Oyserman 2001).
+
+## AI is a belief about the future, rarely an experience
+
+The clearest pattern concerns how people write about AI.
+
+- **First-hand reports do not name AI.** Since ChatGPT's release, none of the 231 posts in which people described a change in their own job, or that of someone they know, named AI as the cause. Of 183 posts in which authors reported losing their own job and gave a reason, three named AI (1.6%). A US survey by Gallup, not directly comparable, points the same way, with 1% of laid-off workers naming AI or automation as the reason they were let go.
+- **AI is described as something that will happen to sectors and occupations.** Of the cause-and-effect links that name AI, 63% concern a sector or occupation, 25% the whole economy and only 12% a single firm. More than half (56%) are predictions about the future.
+- **When AI actually affects people's own jobs, it is usually through a change in tasks.** In the AI sample since ChatGPT's release, 55 posts describe AI changing the author's own job, and 50 of them describe a change in tasks.
+
+When people write about AI in general, it is usually about lost jobs. When they write about AI in their own job, it is usually about changed tasks. These two descriptions need not contradict each other. Most AI narratives are predictions, and a prediction about future job losses cannot yet be checked against what people experience now.
+
+## The AI narrative is mostly about harm, and often disputed
+
+Almost three in four AI narratives (72.5%) name only negative outcomes for workers, such as jobs destroyed, fewer entry-level jobs or a hiring freeze. One in five (20.3%) says that AI changes what people do in their jobs without saying that jobs are lost. New jobs hardly appear. Only 3.9% of the cause-and-effect links that name AI end in jobs created.
+
+![The average narrative, with causes on the left and outcomes on the right](article_figures/average_narrative.png)
+
+*The average of all 627 narratives in posts with a keyword. Circle size shows the share of narratives naming a factor, and line width the share containing a link. AI is shown in red. This set includes posts selected for mentioning AI, so AI appears in 35% of them. How often AI is named is shown in the bar chart above, not here.*
+
+The most common single link in the graph is AI leading to jobs destroyed, contained in 23% of these narratives. The link from AI to a change in tasks is contained in 8%.
+
+Claims about AI also meet more disagreement than claims about other causes. Of the replies to a claim that names AI, 16% reject it, against fewer than 1% of the replies to claims about the economy or firms' decisions. Even among posts that mention AI and link it to a change in employment, fewer than half (43%) assert the link themselves. The others pass on someone else's claim, question it or reject it.
+
+## What this suggests for policy
+
+Three implications follow, within the limits of a single study of online communities.
+
+1. **Agreeing with a survey statement about AI is different from naming AI unprompted.** High agreement with survey statements that AI will destroy jobs does not show that AI is the explanation people give in their own words. Policy that responds to public worry about AI should measure that worry in both ways, with closed and with open questions.
+2. **Careers guidance could say more about changing tasks and new jobs.** In these communities, AI narratives are mostly about jobs being lost, while changing tasks and new jobs rarely appear. A belief that AI will replace people might also lead to a general sense of helplessness, which in turn might reduce the willingness to retrain or to rethink important decisions about education. Whether such narratives actually change people's choices is a hypothesis for an experiment, not something this study can show.
+3. **Keyword searches and AI coders need checking.** The keyword search found only about four in ten of the relevant posts. Measured over all posts, AI's share among the narratives is 17.4% rather than 14.0%. The language model that coded the texts also saw causes where I saw none. Anyone who monitors public opinion on social media with these tools should measure how often the tools err.
+
+> **How I did it**
+>
+> **Data.** Complete post archives of six German-language subreddits (789,879 posts, January 2019 to September 2026). 27,611 posts contain at least one keyword about employment or AI.
+>
+> **Samples.** Three random samples, each drawn once with a recorded seed before any post was read. They comprise 8,070 posts with an employment keyword (for how often AI is named), 3,600 posts with an AI keyword (for what AI narratives say), and 2,455 posts without any keyword (to measure what the keyword search misses). Weights carry the results from the posts read to all the posts each sample was drawn from.
+>
+> **Coding with a language model.** A large language model (Claude Opus 5.5) coded every post and comment against a written codebook adapted from Andre et al. I wrote the codebook with the model, decided every question about its rules and logged each revision.
+>
+> **My blind checks.** I coded random samples myself without seeing the model's codes. In the final check of 180 units, agreement on whether a post states a cause at all was low (Krippendorff's α = .43). In 50 of the 51 disagreements, the model saw a cause and I did not. Because the model over-detects causes other than AI, correcting for this error raises AI's share among narratives, from 14.0% to 15.4% (95% interval 9.8% to 26.2%). The paper reports both figures.
+>
+> **Limits.** Reddit users are a self-selected group, and the communities were chosen by hand. Many Reddit posts ask for advice or describe personal problems, which may explain why firms' decisions are named so often as a cause of changes in employment. The results describe what is written in these communities, not what people in Germany believe.
+
+**[Read the full paper (PDF, 47 pages)](PAPER_v6_final.pdf)**, with the methods, all tables, the reliability checks and a list of every change made to the analysis plans.
+
+*Source cited beyond the paper.* Schwarz, N., and Oyserman, D. (2001). Asking questions about behavior: Cognition, communication, and questionnaire construction. *American Journal of Evaluation*, 22(2), 127–160.
+
+*No Reddit post is quoted in this article.*

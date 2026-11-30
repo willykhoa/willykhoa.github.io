@@ -1,0 +1,25 @@
+---
+title: "About"
+---
+
+Five years in commercial research in Cologne, most recently as project manager: over a
+hundred secondary research projects across energy, automotive, banking and insurance,
+healthcare and education. The work meant tracking regulatory and macroeconomic developments,
+conducting expert interviews, and condensing findings into briefings and decision papers.
+
+Since 2026, volunteer work with Volt Europa as a policy quality reviewer and co-lead of its
+health policy community.
+
+M.Sc. Economics, University of Cologne (behavioural economics, market and mechanism design).
+Master's thesis on optimal dynamic matching in markets without prices, such as kidney
+exchange (2021).
+
+## Methods and tools
+
+R (working knowledge: tidyverse, ggplot2); regression, structural equation modelling, factor
+and multilevel analysis (coursework); Orbis, Factiva, Eikon, Crunchbase; Elicit, NotebookLM.
+
+## Languages
+
+Vietnamese (native), English (near-native), German (full professional proficiency).
+

@@ -1,0 +1,30 @@
+---
+title: "How I review policy papers"
+subtitle: "Policy quality review for Volt Europa, since May 2026"
+description: "The four lines of questioning I use to test draft policy papers for coherence, evidence, feasibility and relevance."
+date: 2026-05-01
+---
+
+I review draft policy papers against a quality framework covering coherence, evidence base,
+feasibility, clarity, and social and political relevance. My approach runs along four lines
+of questioning rather than a fixed sequence. In practice the work is iterative, and findings
+at one stage send me back to an earlier one.
+
+**Problem definition.** Which causes and affected groups does the paper name, and which does
+it leave out? Omissions here determine the solution space available later.
+
+**Internal coherence.** I look for contradictions between objectives, scope and measures,
+for unclear boundaries, and for definition drift, where a central term changes meaning
+between sections.
+
+**Evidence base.** I check whether sources actually support the claims assigned to them,
+whether individual sources are carrying more weight than they can bear, and how well central
+claims hold against the wider research literature, including a deliberate search for
+counter-evidence.
+
+**Feasibility and effect.** Who implements the measure, under what incentives? How do
+affected actors respond, and could that response undercut the goal? What distributional
+effects follow?
+
+Throughout, I test whether several separate findings trace back to one deeper cause, and
+whether the severity of my critique is proportionate to the maturity of the document.

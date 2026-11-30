@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Willy Khoa Nguyễn"
+  site-url: https://willykhoa.github.io
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: work.qmd
+        text: Work
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    center: "© 2026 Willy Khoa Nguyễn"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    lang: en
+    toc: false

@@ -1,0 +1,32 @@
+---
+title: "Willy Khoa Nguyễn"
+subtitle: "Mindset, resilience and employability: how people respond when work changes"
+listing:
+  id: featured
+  contents:
+    - work/ai-narratives/index.qmd
+    - work/micro-credentials/index.qmd
+    - work/policy-review/index.qmd
+  type: grid
+  grid-columns: 3
+  fields: [title, description]
+  sort: false
+---
+
+
+I study how people respond when work changes: their mindset, their resilience, and the
+choices they make about education, training and employability. Those choices depend partly
+on what people believe drives the labour market, so I look at the explanations people give
+and at the policies meant to help them adapt.
+
+I am looking for work as a **policy advisor** on education, skills and employment.
+
+**Methods:** narrative and text analysis in R, review of draft policy papers, and secondary
+research condensed into briefings for decision-makers.
+
+## Selected work
+
+::: {#featured}
+:::
+
+[All work →](work.qmd)

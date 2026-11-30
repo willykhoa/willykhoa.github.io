@@ -1,0 +1,12 @@
+---
+title: "Work"
+listing:
+  contents: work
+  type: grid
+  grid-columns: 2
+  fields: [title, subtitle, description]
+  sort: "date desc"
+---
+
+Work samples on how people and education systems adapt to changes in work, and the methods
+I use for it.
