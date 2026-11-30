@@ -12,6 +12,8 @@ implementation gap rather than from the absence of a framework: it breaks the pr
 funding, uneven national implementation, and missing labour-market credibility, and maps each
 to a measurable goal.
 
+[Read the full brief (PDF, 8 pages)](Nguyen-Micro-Credentials-Policy-Brief.pdf)
+
 The analytical work is in the scoping: where the problem boundary lies, what it depends on,
 and what is deliberately excluded. The limitations section sets out where the draft is
 weakest and under what conditions it would no longer hold.
