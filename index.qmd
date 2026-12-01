@@ -37,7 +37,7 @@ I'm open to research and policy roles in education and related fields such as he
 
 <h2 class="lead-headline"><a href="work/ai-narratives/index.qmd">How often do people name AI when jobs change?</a></h2>
 
-I studied how people on German-language Reddit explained changes in work between 2019 and
+I analysed how people on German-language Reddit explained changes in work between 2019 and
 2026. Since ChatGPT's release, one in seven of those explanations names AI as a cause.
 Firms' decisions (40%) and the economy (24%) come up far more often, and none of 231
 first-hand accounts of a changed job named AI.
