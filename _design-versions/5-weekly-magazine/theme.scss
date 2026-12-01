@@ -35,7 +35,8 @@ h2 { border-bottom: none !important; }
 
 .navbar { box-shadow: none; padding-top: .8rem; padding-bottom: .8rem; }
 .navbar-title { font-family: $sans; font-weight: 600; font-size: 1rem; letter-spacing: .01em; }
-.navbar .nav-link { font-family: $sans; font-size: .9rem; }
+.navbar .nav-link { font-family: $sans; font-size: 1.035rem; }
+.navbar .nav-link .bi { font-size: 1.265rem; }
 .nav-footer { font-family: $sans; font-size: .8rem; border-top: 1px solid $rule; }
 
 main.content { max-width: 700px; }

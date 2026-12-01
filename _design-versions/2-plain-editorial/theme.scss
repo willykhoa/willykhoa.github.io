@@ -34,7 +34,8 @@ h2 { border-bottom: none !important; }
 
 .navbar { border-bottom: 1px solid $ink; box-shadow: none; }
 .navbar-title { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.3rem; }
-.navbar .nav-link { font-family: $sans; font-size: .85rem; font-weight: 500; }
+.navbar .nav-link { font-family: $sans; font-size: .98rem; font-weight: 500; }
+.navbar .nav-link .bi { font-size: 1.265rem; }
 .nav-footer { border-top: 1px solid $ink; font-family: $sans; font-size: .8rem; }
 
 main.content { max-width: 720px; }
