@@ -11,6 +11,8 @@ website:
   search: false
   navbar:
     right:
+      - href: index.qmd
+        text: Home
       - href: work.qmd
         text: Work
       - href: about.qmd
