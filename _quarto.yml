@@ -3,10 +3,11 @@ project:
   output-dir: _site
   resources:
     - fonts/
+    - CNAME
 
 website:
   title: "Willy Khoa Nguyen"
-  site-url: https://willykhoa.github.io
+  site-url: https://willykhoa.com
   search: false
   navbar:
     right:
